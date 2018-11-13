@@ -1,4 +1,4 @@
-Fall Quarter Expected Timeline
+### Fall Quarter Expected Timeline
 
 11/03/18 - Beginning Workshop
 
