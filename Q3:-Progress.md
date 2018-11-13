@@ -1,6 +1,7 @@
-Progress Update!
+### Progress Update!
 
 [Progress Image of the Town](https://drive.google.com/a/ucsd.edu/file/d/1SdBK-WaNXhCWnlnXSAXBJVK7r2isRKNG/view?usp=sharing)
+![](http://drive.google.com/uc?export=view&id=1SdBK-WaNXhCWnlnXSAXBJVK7r2isRKNG)
 
 We've been working on developing 3D assets and textures for the past 3 weeks since starting the project. This includes generic homes, plants, the school, a park, and shops.
 
