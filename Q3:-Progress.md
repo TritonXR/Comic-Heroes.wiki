@@ -1,3 +1,11 @@
-Progress Update
+Progress Update!
 
-Halfway through the quarter, you’ll be expected to write a report of your current progress. This should include what you’ve accomplished so far during the quarter, what still needs to be done, and how your progress is going related to your timeline. You should include at least one screenshot or video from your project, which shows the progress you’ve made and demonstrates some of what you wrote about.
+[Progress Image of the Town](https://drive.google.com/a/ucsd.edu/file/d/1SdBK-WaNXhCWnlnXSAXBJVK7r2isRKNG/view?usp=sharing)
+
+We've been working on developing 3D assets and textures for the past 3 weeks since starting the project. This includes generic homes, plants, the school, a park, and shops.
+
+We still need to set up the shops and the park, and we still need to create 3D models of the hill shrine and 3D characters and monsters (and rig and animate them).
+
+Overall, we are on time in relation to our timeline set.
+
+Date: 11/12/18
