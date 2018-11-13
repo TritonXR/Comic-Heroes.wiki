@@ -1,4 +1,4 @@
-Fall Quarter 2018
+### Fall Quarter 2018
 
 Project Lead: Joseph Minh Duong (Management, 3D Design, story writing, Programming)
 Team Members: Danny Vo (Programming)
